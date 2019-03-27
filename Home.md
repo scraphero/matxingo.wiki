@@ -2,7 +2,7 @@
 ## Battery Monitor
 ### Schematic
 
-<div><img src="https://github.com/scraphero/matxingo/blob/master/Doc/battery_schematic.svg" width="300" alt="alt-text"/><div!>
+<div><img src="https://github.com/scraphero/matxingo/blob/master/doc/battery_schematic.svg" width="300" alt="alt-text"/><div!>
 
 You may connect every thing as shown in the schematic
 ### Bill of Materials
