@@ -1,3 +1,7 @@
+# INTRODUCCION
+Vamos a participar en [Euskelec](http://euskelec.eus/) un campeonato regional de vehiculos electricos.
+
+
 # USER GUIDE
 ## Battery Monitor
 ### Schematic
