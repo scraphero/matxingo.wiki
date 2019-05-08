@@ -10,7 +10,6 @@ As you can see in the image avobe, the purpose is to get:
 * Battery data such as level, instant consumption, time autonomy.
 * Tachometer, the speed on the wheel.
 
-You may connect every thing as shown in the schematic
 ### Bill of Materials
 * [Nextion HMI Display](https://nextion.itead.cc/nextion-shop/) | our files are ready for model NX3224T024_011R
 * [Arduno UNO](https://store.arduino.cc/arduino-uno-rev3) | May work on most arduino models
