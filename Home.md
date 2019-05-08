@@ -4,10 +4,7 @@ Valued aspects by a jury are such as innovation, design etc. other than a resist
 We all are a team "Matxingo" divided in smaller teams. There is a team developing the chassis, other team is developing a website for the project and me and my team we are developing the electronics for the vehicle.
 In this repository you can find the part of the project I'm developing. It's an independent block of the project and completely useful by itself.
 
-# USER GUIDE
-## Battery Monitor
-### Schematic
-
+## Purpose
 <div><img src="https://github.com/scraphero/matxingo/blob/feature/tachometer/doc/project_basic_schem.svg" width="300" alt="alt-text"/><div!>
 
 You may connect every thing as shown in the schematic
