@@ -1,6 +1,8 @@
-# INTRODUCCION
-Vamos a participar en [Euskelec](http://euskelec.eus/) un campeonato regional de vehiculos electricos.
-
+# INTRODUCTION
+I'm going to take part in [Euskelec](http://euskelec.eus/) a local electric vehicle competition.
+Valued aspects by a jury are such as innovation, design etc. other than a resistance race, breaking test etc.
+We all are a team "Matxingo" divided in smaller teams. There is a team developing the chassis, other team is developing a website for the project and me and my team we are developing the electronics for the vehicle.
+In this repository you can find the part of the project I'm developing. It's an independent block of the project and completely useful by itself.
 
 # USER GUIDE
 ## Battery Monitor
