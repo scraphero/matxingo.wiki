@@ -8,8 +8,9 @@ In this repository you can find the part of the project I'm developing. It's an 
 <div><img src="https://github.com/scraphero/matxingo/blob/feature/tachometer/doc/project_basic_schem.svg" width="300" alt="alt-text"/><div!>
 As you can see in the image avobe, the purpose is to get:
 
-* Battery data such as level, instant consumption, time autonomy.
+* Battery data such as level, instant consumption, autonomy time left.
 * Tachometer, the speed on the wheel.
+* Autonomy distance left.
 
 ### Bill of Materials
 * [Nextion HMI Display](https://nextion.itead.cc/nextion-shop/) | our files are ready for model NX3224T024_011R
