@@ -14,6 +14,7 @@ As you can see in the image avobe, the purpose is to get:
 * Display this information.
 
 ## Setup
+<div><img src="https://github.com/scraphero/matxingo/blob/feature/tachometer/doc/schematic.svg" width="300" alt="alt-text"/><div!>
 
 ### Arduino
 You may upload ecuino/ecuino.ino
