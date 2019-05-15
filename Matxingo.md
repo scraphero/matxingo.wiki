@@ -5,7 +5,7 @@ We all are a team "Matxingo" divided in smaller teams. There is a team developin
 In this repository you can find the part of the project I'm developing. It's an independent block of the project and completely useful by itself.
 
 ## Purpose
-<div><img src="https://github.com/scraphero/matxingo/blob/feature/tachometer/doc/project_basic_schem.svg" width="300" alt="alt-text"/><div!>
+<div><img src="https://github.com/scraphero/matxingo/blob/feature/tachometer/doc/project_basic_schem.svg" width="300" position="center" alt="alt-text"/><div!>
 As you can see in the image avobe, the purpose is to get:
 
 * Battery data such as level, instant consumption, autonomy time left.
